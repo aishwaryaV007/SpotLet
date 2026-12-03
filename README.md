@@ -14,6 +14,8 @@
 
 ### *Spot it. Let it. Done.*
 
+[GitHub repository](https://github.com/aishwaryaV007/SpotLet)
+
 > **Map-powered rental discovery for 500 million Indians looking for a home.**
 
 <br/>
